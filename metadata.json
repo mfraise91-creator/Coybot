@@ -1,0 +1,6 @@
+{
+  "name": "BTC Quant",
+  "description": "Quantitative BTC/USDT multi-factor confluence analyzer and Pre-Round / In-Round directional prediction terminal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

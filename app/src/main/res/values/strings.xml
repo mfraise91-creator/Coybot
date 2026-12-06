@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">BTC Quant</string>
+    <string name="nav_terminal">Terminal</string>
+    <string name="nav_telemetry">Telemetry</string>
+    <string name="nav_playbook">Playbook</string>
+    <string name="mode_pre_round">Pre-Round</string>
+    <string name="mode_in_round">In-Round</string>
+    <string name="fetch_live">Live Feed</string>
+    <string name="copy_report">Copy Report</string>
+    <string name="report_copied">Strict analyst report copied to clipboard</string>
+</resources>
